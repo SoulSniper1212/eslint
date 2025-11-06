@@ -63,4 +63,4 @@ const validTestCases = [
 
 **To address:** Remove any `errors`/`output` properties from valid test cases.
 
-**Related issue(s):** [#19969](https://github.com/eslint/eslint/issues/18960)
+**Related issue(s):** [#18960](https://github.com/eslint/eslint/issues/18960)
